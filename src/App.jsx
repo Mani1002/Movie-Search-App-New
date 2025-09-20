@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import FavouritePage from "./FavouritePage";
 import MovieDetails from "./MovieDetails";
 import HomePage from "./HomePage";
